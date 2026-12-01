@@ -974,5 +974,27 @@
       "exe_0003"
     ],
     "fuente": "[Rubén Jiménez Jiménez](https://github.com/rujimenez05/math-apps), con licencia Apache 2.0. Presentado en el [grupo de Telegram de eXeLearning](https://t.me/eXeLearning/46122) el 24-10-2026."
+  },
+  {
+    "id": "exe_0041",
+    "titulo": "elpx-diff",
+    "resumen": "Compara dos versiones de un proyecto de eXeLearning y muestra qué ha cambiado: páginas, iDevices, propiedades y archivos, también sobre la página tal como la verá el alumnado.",
+    "descripcion": "### elpx-diff\n\nAplicación web para ver qué ha cambiado entre dos versiones de un mismo proyecto de eXeLearning (.elpx).\n\n**Para qué sirve**\n\n- Revisar los cambios que otra persona ha hecho en un material compartido.\n- Comprobar qué se ha modificado entre una versión antigua y la actual de un recurso.\n- Ver las páginas añadidas, eliminadas, renombradas o movidas, y en cada una los iDevices añadidos, modificados o eliminados, con el texto cambiado marcado en verde y en rojo.\n- Comparar también las propiedades del proyecto (título, autoría, licencia, estilo) y los archivos incluidos.\n\n**Cómo se usa**\n\nSe arrastran los dos archivos .elpx a la página. Los archivos no se suben a ningún servidor: la comparación se hace en el propio navegador.\n\nEl resultado se puede ver de tres formas: **Texto**, **Dos columnas** y **Con su diseño**. Esta última muestra cada página como la verá el alumnado, con los cambios marcados en su sitio, y permite pasar de la versión antigua a la nueva.\n\nTambién tiene una versión para la línea de órdenes (`npx elpx-diff antiguo.elpx nuevo.elpx`).\n\n**Advertencia**\n\nEn la vista **Con su diseño** no se muestra lo que la página carga de internet, como un vídeo insertado.\n\n**URL:** https://ateeducacion.github.io/elpx-diff/",
+    "donde": [],
+    "script": "",
+    "etiquetas": [
+      "comparar",
+      "versiones",
+      "cambios",
+      "revisión",
+      "ELPX"
+    ],
+    "categorias": [
+      "Programas complementarios"
+    ],
+    "relacionados": [
+      "exe_0007"
+    ],
+    "fuente": "[Área de Tecnología Educativa del Gobierno de Canarias](https://github.com/ateeducacion/elpx-diff). Programado por Ernesto Serrano; la vista «Con su diseño» la aportó Juan José de Haro. Licencia AGPL v3."
   }
 ]
