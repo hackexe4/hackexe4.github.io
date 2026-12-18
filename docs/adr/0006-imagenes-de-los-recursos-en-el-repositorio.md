@@ -24,6 +24,10 @@ entonces las fichas solo tenían texto y código.
   licencia de ese repositorio, que se indica en `TERCEROS.md`: CC0 en la
   mayoría y GPL-3.0 en el estilo Boost (`exe_0038`, añadido el 09-10-2026),
   derivado del tema Boost de Moodle.
+- Si el autor no publica una captura, se hace una propia con el estilo aplicado
+  al recurso de ejemplo «El ciclo del agua» (CC0) y sus propios iconos, para que
+  se pueda comparar con los demás. Es el caso de EducaAnd Adultos (`exe_0042`,
+  añadido el 18-12-2026); la captura lleva la licencia del estilo, CC BY-SA 4.0.
 
 ## Alternativas descartadas
 

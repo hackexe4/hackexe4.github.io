@@ -997,5 +997,30 @@
       "exe_0007"
     ],
     "fuente": "[Área de Tecnología Educativa del Gobierno de Canarias](https://github.com/ateeducacion/elpx-diff). Programado por Ernesto Serrano; la vista «Con su diseño» la aportó Juan José de Haro. Licencia AGPL v3."
+  },
+  {
+    "id": "exe_0042",
+    "titulo": "Estilo EducaAnd Adultos",
+    "resumen": "Estilo corporativo de la Educación Permanente de Andalucía, adaptado a eXeLearning 4.0.6: índice lateral, iconos propios y cajas de colores según el tipo de actividad.",
+    "descripcion": "### Estilo EducaAnd Adultos\n\nEstilo corporativo de la Educación Permanente de Andalucía, adaptado por Joaquín Mesa a eXeLearning 4.0.6. El original, para eXeLearning 2.9, es de la Consejería de Educación y Deporte de la Junta de Andalucía.\n\n**Cómo es**\n\n- Índice a la izquierda con las páginas y subpáginas, que se oculta con el botón «Menú». En el móvil aparece encima del contenido.\n- Número de página y botones de anterior y siguiente, arriba y al final de cada página.\n- Cada caja toma su color del icono que se le pone: verde para los de motivación (los que empiezan por `udl_eng`), morado para los de presentación de la información (`udl_rep`) y azul para los demás.\n- Trae sus propios iconos para las cajas: objetivos, reto, rúbrica, vocabulario, debate, tarea grupal, lengua de signos, etc.\n- Letra Atkinson Hyperlegible, diseñada por el Braille Institute para facilitar la lectura a personas con baja visión.\n\nFunciona con eXeLearning 4.0.6.\n\n**Cómo se instala**\n\n1. Se descarga el estilo: [educaand_adultos.zip](https://github.com/jmesa65/educaand-adultos-exe4/releases/latest/download/educaand_adultos.zip). No hay que descomprimirlo.\n2. En eXeLearning, se abre **Utilidades → Estilos** y se importa el ZIP desde la pestaña **Importado**.\n\n**Más información**\n\n[Artículo de Joaquín Mesa](https://educaptic.wordpress.com/2026/11/26/descarga-del-estilo-educaand-adultos-actualizado-para-exelearning-4-06/) en su blog Educaptic, donde explica cómo hizo la adaptación.\n\n**URL:** https://github.com/jmesa65/educaand-adultos-exe4",
+    "donde": [],
+    "script": "",
+    "etiquetas": [
+      "estilos",
+      "educación de adultos",
+      "Andalucía",
+      "DUA",
+      "diseño"
+    ],
+    "categorias": [
+      "Estilos"
+    ],
+    "relacionados": [
+      "exe_0006",
+      "exe_0022"
+    ],
+    "imagen": "img/estilo-educaand-adultos.webp",
+    "miniatura": "img/estilo-educaand-adultos-mini.webp",
+    "fuente": "[Joaquín Mesa](https://github.com/jmesa65/educaand-adultos-exe4), a partir del [estilo original para eXeLearning 2.9](https://exelearning.net/educaand_adultos/) de la Consejería de Educación y Deporte de la Junta de Andalucía. Presentado en el [grupo de Telegram de eXeLearning](https://t.me/eXeLearning/46873) el 07-12-2026. Licencia CC BY-SA 4.0; la tipografía, SIL OFL 1.1."
   }
 ]
