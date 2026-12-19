@@ -1022,5 +1022,85 @@
     "imagen": "img/estilo-educaand-adultos.webp",
     "miniatura": "img/estilo-educaand-adultos-mini.webp",
     "fuente": "[Joaquín Mesa](https://github.com/jmesa65/educaand-adultos-exe4), a partir del [estilo original para eXeLearning 2.9](https://exelearning.net/educaand_adultos/) de la Consejería de Educación y Deporte de la Junta de Andalucía. Presentado en el [grupo de Telegram de eXeLearning](https://t.me/eXeLearning/46873) el 07-12-2026. Licencia CC BY-SA 4.0; la tipografía, SIL OFL 1.1."
+  },
+  {
+    "id": "exe_0043",
+    "titulo": "Estilo Windows",
+    "resumen": "Estilo que presenta el recurso como un ordenador con Windows 11: cada página se abre en una ventana del Explorador de archivos, con escritorio, menú Inicio y barra de tareas.",
+    "descripcion": "### Estilo Windows\n\nEstilo de eXeLearning que presenta el recurso como un ordenador con Windows 11. Imita su aspecto, pero no es un producto de Microsoft.\n\n**Cómo es**\n\n- Cada página se abre en una ventana del Explorador de archivos: el índice está en el panel de la izquierda, con carpetas y documentos, y arriba se encuentran las flechas, la ruta de la página y el buscador.\n- La ventana se mueve, se maximiza, se minimiza y se cierra. Detrás queda el escritorio, con accesos directos a las páginas principales.\n- El menú Inicio muestra las páginas que faltan por ver y permite bloquear la pantalla o reiniciar el recorrido. La barra de tareas incluye el calendario, el tamaño de la letra y la batería, que se carga con las páginas vistas.\n- En el móvil, la ventana ocupa toda la pantalla.\n- Sigue el tema claro u oscuro del sistema. Al imprimir, o sin JavaScript, el contenido se lee como una página normal.\n\nFunciona con eXeLearning 4.0.5 o posterior.\n\n**Lo más sencillo: partir del proyecto de ejemplo**\n\nEl ejemplo «Ecuaciones de segundo grado» ya lleva el estilo dentro. **Al abrirlo en eXeLearning, el programa ofrece instalar el estilo, sin tener que importarlo aparte.**\n\n1. Se descarga el proyecto de ejemplo, [ecuaciones-segundo-grado.elpx](https://jjdeharo.github.io/exelearning-estilos/windows/descargas/ecuaciones-segundo-grado.elpx). También se puede [abrir en eXeLearning online](https://static.exelearning.dev/?url=https://jjdeharo.github.io/exelearning-estilos/windows/descargas/ecuaciones-segundo-grado.elpx) y descargarlo desde allí como archivo de eXeLearning (.elpx).\n2. Se abre en eXeLearning y se acepta instalar el estilo cuando el programa lo pregunta.\n3. Se sustituye el contenido del ejemplo por el propio, o se aplica el estilo, ya instalado, a otro proyecto.\n\n**Instalar solo el estilo**\n\nSe descarga el estilo ([windows.zip](https://jjdeharo.github.io/exelearning-estilos/windows/descargas/windows.zip)) y, en eXeLearning, se importa el archivo ZIP desde el panel de estilos, en la pestaña de estilos importados.\n\n**Para verlo publicado**\n\n[Ejemplo publicado](https://jjdeharo.github.io/exelearning-estilos/windows/): el recurso «Ecuaciones de segundo grado» con este estilo.\n\n**URL:** https://jjdeharo.github.io/exelearning-estilos/windows/",
+    "donde": [],
+    "script": "",
+    "etiquetas": [
+      "estilos",
+      "Windows",
+      "ordenador",
+      "escritorio",
+      "diseño"
+    ],
+    "categorias": [
+      "Estilos"
+    ],
+    "relacionados": [
+      "exe_0006",
+      "exe_0022",
+      "exe_0044",
+      "exe_0045"
+    ],
+    "imagen": "img/estilo-windows.webp",
+    "miniatura": "img/estilo-windows-mini.webp",
+    "fuente": "[Juan José de Haro](https://github.com/jjdeharo/exelearning-estilos/tree/main/windows). Licencia AGPL v3 o posterior; el recurso de ejemplo, CC BY-SA 4.0; la tipografía Selawik, SIL OFL 1.1."
+  },
+  {
+    "id": "exe_0044",
+    "titulo": "Estilo Android",
+    "resumen": "Estilo que presenta el recurso como una aplicación en un móvil Android, que se puede girar y ampliar, con botones que funcionan y la batería como progreso de lectura.",
+    "descripcion": "### Estilo Android\n\nEstilo de eXeLearning que presenta el recurso como una aplicación en un móvil Android, con Material Design 3.\n\n**Cómo es**\n\n- En el ordenador se dibuja el móvil, que se puede girar entre vertical y horizontal. En horizontal, otro botón lo amplía hasta llenar la ventana.\n- El botón de encendido apaga la pantalla y deja la hora a la vista, y los de volumen cambian el tamaño de la letra.\n- La batería indica el progreso de lectura: se carga con las páginas vistas.\n- El índice se abre en un panel lateral, y la barra de navegación tiene los botones Anterior, Inicio, Índice y Siguiente.\n- En un móvil de verdad, el recurso ocupa toda la pantalla.\n- Sigue el tema claro u oscuro del sistema. Al imprimir, o sin JavaScript, el contenido se lee como una página normal.\n\nFunciona con eXeLearning 4.0.5 o posterior.\n\n**Lo más sencillo: partir del proyecto de ejemplo**\n\nEl ejemplo «Ecuaciones de segundo grado» ya lleva el estilo dentro. **Al abrirlo en eXeLearning, el programa ofrece instalar el estilo, sin tener que importarlo aparte.**\n\n1. Se descarga el proyecto de ejemplo, [ecuaciones-segundo-grado.elpx](https://jjdeharo.github.io/exelearning-estilos/android/descargas/ecuaciones-segundo-grado.elpx). También se puede [abrir en eXeLearning online](https://static.exelearning.dev/?url=https://jjdeharo.github.io/exelearning-estilos/android/descargas/ecuaciones-segundo-grado.elpx) y descargarlo desde allí como archivo de eXeLearning (.elpx).\n2. Se abre en eXeLearning y se acepta instalar el estilo cuando el programa lo pregunta.\n3. Se sustituye el contenido del ejemplo por el propio, o se aplica el estilo, ya instalado, a otro proyecto.\n\n**Instalar solo el estilo**\n\nSe descarga el estilo ([android.zip](https://jjdeharo.github.io/exelearning-estilos/android/descargas/android.zip)) y, en eXeLearning, se importa el archivo ZIP desde el panel de estilos, en la pestaña de estilos importados.\n\n**Para verlo publicado**\n\n[Ejemplo publicado](https://jjdeharo.github.io/exelearning-estilos/android/): el recurso «Ecuaciones de segundo grado» con este estilo.\n\n**URL:** https://jjdeharo.github.io/exelearning-estilos/android/",
+    "donde": [],
+    "script": "",
+    "etiquetas": [
+      "estilos",
+      "Android",
+      "móvil",
+      "diseño"
+    ],
+    "categorias": [
+      "Estilos"
+    ],
+    "relacionados": [
+      "exe_0006",
+      "exe_0022",
+      "exe_0043",
+      "exe_0045"
+    ],
+    "imagen": "img/estilo-android.webp",
+    "miniatura": "img/estilo-android-mini.webp",
+    "fuente": "[Juan José de Haro](https://github.com/jjdeharo/exelearning-estilos/tree/main/android). Licencia AGPL v3 o posterior; el recurso de ejemplo, CC BY-SA 4.0; la tipografía Roboto, Apache 2.0."
+  },
+  {
+    "id": "exe_0045",
+    "titulo": "Estilo Consola",
+    "resumen": "Estilo que presenta el recurso como una terminal de Linux, con el índice en forma de árbol y una línea de órdenes para moverse, buscar, calcular y dibujar gráficas.",
+    "descripcion": "### Estilo Consola\n\nEstilo de eXeLearning que presenta el recurso como una terminal de Linux.\n\n**Cómo es**\n\n- El índice aparece como el árbol de carpetas de la orden `tree`, y cada página empieza con su ruta en la línea de órdenes.\n- Al final de cada página se pueden escribir órdenes: `ls` y `cd` para moverse por el recurso, `grep` para buscar, `calc` para calcular, `plot` para dibujar la gráfica de una función con caracteres y `help` para ver cómo se usan.\n- Una barra inferior reúne los botones Anterior, Índice y Siguiente, el número de página y la hora.\n- Las actividades van enmarcadas con doble línea, como los cuadros de diálogo de una terminal.\n- Al imprimir, o sin JavaScript, el contenido se lee como una página normal.\n\nFunciona con eXeLearning 4.0.5 o posterior.\n\n**Lo más sencillo: partir del proyecto de ejemplo**\n\nEl ejemplo «Ecuaciones de segundo grado» ya lleva el estilo dentro. **Al abrirlo en eXeLearning, el programa ofrece instalar el estilo, sin tener que importarlo aparte.**\n\n1. Se descarga el proyecto de ejemplo, [ecuaciones-segundo-grado.elpx](https://jjdeharo.github.io/exelearning-estilos/consola/descargas/ecuaciones-segundo-grado.elpx). También se puede [abrir en eXeLearning online](https://static.exelearning.dev/?url=https://jjdeharo.github.io/exelearning-estilos/consola/descargas/ecuaciones-segundo-grado.elpx) y descargarlo desde allí como archivo de eXeLearning (.elpx).\n2. Se abre en eXeLearning y se acepta instalar el estilo cuando el programa lo pregunta.\n3. Se sustituye el contenido del ejemplo por el propio, o se aplica el estilo, ya instalado, a otro proyecto.\n\n**Instalar solo el estilo**\n\nSe descarga el estilo ([consola.zip](https://jjdeharo.github.io/exelearning-estilos/consola/descargas/consola.zip)) y, en eXeLearning, se importa el archivo ZIP desde el panel de estilos, en la pestaña de estilos importados.\n\n**Para verlo publicado**\n\n[Ejemplo publicado](https://jjdeharo.github.io/exelearning-estilos/consola/): el recurso «Ecuaciones de segundo grado» con este estilo.\n\n**URL:** https://jjdeharo.github.io/exelearning-estilos/consola/",
+    "donde": [],
+    "script": "",
+    "etiquetas": [
+      "estilos",
+      "Linux",
+      "terminal",
+      "consola",
+      "diseño"
+    ],
+    "categorias": [
+      "Estilos"
+    ],
+    "relacionados": [
+      "exe_0006",
+      "exe_0022",
+      "exe_0043",
+      "exe_0044"
+    ],
+    "imagen": "img/estilo-consola.webp",
+    "miniatura": "img/estilo-consola-mini.webp",
+    "fuente": "[Juan José de Haro](https://github.com/jjdeharo/exelearning-estilos/tree/main/consola). Licencia AGPL v3 o posterior; el recurso de ejemplo, CC BY-SA 4.0; la tipografía DejaVu Sans Mono, licencia de Bitstream Vera."
   }
 ]
