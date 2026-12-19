@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
+<!-- Original editable de compartir.jpg, la imagen que sale al compartir la web. Cómo se genera: README.md, «Imagen para redes». -->
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<title>Imagen para redes de HackeXe4</title>
+<style>
+  :root { --azul:#2563eb; --noche:#0f172a; --cambio:#ff5a36; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { width:1200px; height:630px; overflow:hidden; position:relative; background:var(--azul);
+         font-family:'Noto Sans',system-ui,sans-serif; color:#fff; }
+  .texto { position:absolute; left:60px; top:64px; width:500px; }
+  .logo { width:84px; height:84px; border-radius:19px; background:#fff; color:var(--azul);
+          display:grid; place-items:center; font-weight:800; font-size:37px; letter-spacing:-1.5px; }
+  h1 { font-size:92px; line-height:1; font-weight:800; letter-spacing:-3.5px; margin:26px 0 22px -4px; }
+  .lema { font-size:35px; line-height:1.26; font-weight:600; width:440px; }
+  .pie { position:absolute; left:60px; bottom:34px; font-size:17px; color:#dbeafe; }
+
+  .pagina { position:absolute; left:600px; top:30px; width:650px; height:620px; background:#fff; color:#1e293b;
+            border-radius:14px 0 0 0; box-shadow:0 18px 50px rgba(8,20,60,.45); padding:22px 80px 0 40px; }
+  .pagina h2 { font-size:34px; font-weight:800; letter-spacing:-.6px; margin-bottom:14px; }
+  .barra { background:var(--cambio); color:#fff; font-weight:700; font-size:25px; border-radius:8px;
+           padding:10px 20px; margin-bottom:9px; display:flex; justify-content:space-between; align-items:center; }
+  .barra svg { width:24px; height:24px; }
+  .abierta { margin-bottom:0; border-radius:8px 8px 0 0; }
+  .cuerpo { border:2px solid #e2e8f0; border-top:0; border-radius:0 0 8px 8px; padding:14px 20px 16px;
+            font-size:20px; line-height:1.4; color:#475569; margin-bottom:10px; }
+
+  .codigo { position:absolute; left:500px; top:432px; width:600px; background:var(--noche); color:#e2e8f0; border-radius:12px;
+            transform:rotate(-2deg); box-shadow:0 16px 36px rgba(8,20,60,.5); padding:20px 28px 16px;
+            font:600 22px/1.5 'Noto Sans Mono','DejaVu Sans Mono',monospace; white-space:pre; }
+  .c1 { color:#93c5fd; } .c2 { color:#86efac; }
+  .valor { background:var(--cambio); color:#fff; border-radius:5px; padding:2px 7px; }
+  .celo { position:absolute; width:128px; height:34px; background:rgba(255,236,170,.86); box-shadow:0 1px 4px rgba(0,0,0,.2); }
+  .celo.a { left:-44px; top:-8px; transform:rotate(-36deg); }
+  .celo.b { right:-50px; top:2px; transform:rotate(38deg); }
+</style>
+</head>
+<body>
+  <div class="texto">
+    <div class="logo">HX</div>
+    <h1>HackeXe4</h1>
+    <p class="lema">Copia, pega y&nbsp;haz más cosas con eXeLearning</p>
+  </div>
+
+  <div class="pagina">
+    <h2>El ciclo del agua</h2>
+    <div class="barra abierta">Evaporación <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="m5 15 7-7 7 7"/></svg></div>
+    <div class="cuerpo">El calor del Sol transforma en vapor el agua de mares, ríos y lagos.</div>
+    <div class="barra">Condensación <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="m5 9 7 7 7-7"/></svg></div>
+    <div class="barra">Precipitación <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"><path d="m5 9 7 7 7-7"/></svg></div>
+  </div>
+
+  <div class="codigo"><i class="celo a"></i><i class="celo b"></i><span class="c1">$</span>(<span class="c2">'.fx-accordion-title'</span>).<span class="c1">css</span>({
+  <span class="c2">'background-color'</span>: <span class="valor">'#ff5a36'</span>,
+  <span class="c2">'color'</span>: <span class="c2">'#ffffff'</span>
+});</div>
+
+  <p class="pie">@jjdeharo · CC BY-SA 4.0</p>
+</body>
+</html>

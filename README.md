@@ -66,6 +66,7 @@ Alojada en GitHub Pages.
 | `app.js` | Todo el funcionamiento; la cabecera del archivo explica cómo está organizado |
 | `style.css` | Aspecto, con los colores de los temas claro y oscuro al principio |
 | `HackeXe4.json` | Los recursos |
+| `compartir.jpg` | Imagen que sale al compartir la web en redes y mensajería |
 | `docs/adr/` | Las decisiones del proyecto y su motivo |
 
 **Añadir un recurso**
@@ -79,6 +80,10 @@ Alojada en GitHub Pages.
 **Probarlo en local**
 
 La página carga el JSON, y los navegadores no lo permiten si se abre el archivo directamente desde el disco. Hay que servir la carpeta, por ejemplo con `python3 -m http.server 8000`, y abrir `http://localhost:8000`.
+
+**Imagen para redes**
+
+El original editable es `docs/compartir/compartir.html`. Para rehacerla, se abre en un navegador a 1200 × 630 px, se captura y se guarda como `compartir.jpg` en la raíz. Es la misma para toda la web: los enlaces a un recurso llevan su identificador detrás de `#`, que las redes no leen.
 
 **Publicarlo**
 
